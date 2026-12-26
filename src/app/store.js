@@ -3,6 +3,6 @@ import postsReducer from "../features/post/postSlice";
 
 export const store = configureStore({
   reducer: {
-    counter: postsReducer,
+    posts: postsReducer,
   },
 });
