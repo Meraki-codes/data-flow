@@ -1,12 +1,11 @@
-import { useState } from "react";
+import AddPostForm from "./features/post/AddPostForm";
 import "./App.css";
 import PostsList from "./features/post/PostsList";
 
 function App() {
-  const [count, setCount] = useState(0);
-
   return (
     <>
+      <AddPostForm />
       <PostsList />
     </>
   );

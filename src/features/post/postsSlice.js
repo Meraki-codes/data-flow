@@ -13,7 +13,7 @@ const initialState = [
   },
 ];
 
-const postSlice = createSlice({
+const postsSlice = createSlice({
   name: "posts",
   initialState,
   reducers: {
@@ -25,6 +25,6 @@ const postSlice = createSlice({
 
 export const selectAllPosts = (state) => state.posts;
 
-export const { postAdded } = postSlice.actions;
+export const { postAdded } = postsSlice.actions;
 
-export default postSlice.reducer;
+export default postsSlice.reducer;

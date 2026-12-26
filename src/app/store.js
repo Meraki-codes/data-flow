@@ -1,5 +1,5 @@
 import { configureStore } from "@reduxjs/toolkit";
-import postsReducer from "../features/post/postSlice";
+import postsReducer from "../features/post/postsSlice";
 
 export const store = configureStore({
   reducer: {

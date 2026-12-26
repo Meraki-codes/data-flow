@@ -58,8 +58,4 @@ const AddPostForm = () => {
   );
 };
 
-retu;
-
-const onTitleChanged = (e) => setTitle(e.target.value);
-
 export default AddPostForm;

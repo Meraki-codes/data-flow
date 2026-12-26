@@ -1,5 +1,5 @@
 import { useSelector } from "react-redux";
-import { selectAllPosts } from "./postSlice";
+import { selectAllPosts } from "./postsSlice";
 
 const PostsList = () => {
   const posts = useSelector(selectAllPosts);
